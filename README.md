@@ -51,3 +51,7 @@ When changing component styles, also update the corresponding CSS examples in `c
 ## Flow reference
 
 [EcoCycle Figma](https://www.figma.com/design/ZpiPVs3J6ahRnwwGP2kqPL/EcoCycle) supplies the user-flow reference. The visual style was developed separately.
+
+## Design conversation
+
+[English style-guide conversation transcript](docs/style-guide-conversation-en.txt) records the user requests and substantive assistant replies behind the visual direction, logo iterations, typography, responsive behavior, CSS examples, and deployment. Tool output and routine progress updates are excluded; image positions are described in brackets.
