@@ -54,4 +54,4 @@ When changing component styles, also update the corresponding CSS examples in `c
 
 ## Design conversation
 
-[English style-guide conversation transcript](docs/style-guide-conversation-en.txt) records the user requests and substantive assistant replies behind the visual direction, logo iterations, typography, responsive behavior, CSS examples, and deployment. Tool output and routine progress updates are excluded; image positions are described in brackets.
+[English style-guide conversation transcript](docs/ai-conversation.txt) records the user requests and substantive assistant replies behind the visual direction, logo iterations, typography, responsive behavior, CSS examples, and deployment. Tool output and routine progress updates are excluded; image positions are described in brackets.
